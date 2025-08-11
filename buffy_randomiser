@@ -1,0 +1,30 @@
+import random
+
+# Select a season.
+
+season = random.randint(1,7)
+
+# Season one only has 12 episodes.
+
+if season == 1:
+    episode = random.randint(1,12)
+    
+# All the other seasons have 22 episodes.
+    
+else:
+    episode = random.randint(1,22)
+
+# Print out the result with a nice message.
+    
+print('''
+I have randomly selected: Buffy the Vampire Slayer...
+''')
+print('    - Season: ',season)
+print('    - Episode: ',episode)
+print('''
+... for your viewing pleasure.
+
+Janathan:)''')
+
+# There are many interesting things tø see in Nørway, including the majestic Møøse.
+c
